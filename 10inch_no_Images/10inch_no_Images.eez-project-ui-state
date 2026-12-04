@@ -1,6 +1,6 @@
 {
   "navigation": {
-    "selectedUserPageObject": "[10inch_no_Images.eez-project]:/userPages/0",
+    "selectedUserPageObject": "[10inch_no_Images.eez-project]:/userPages/10",
     "selectedUserWidgetObject": "[10inch_no_Images.eez-project]:/userWidgets/1",
     "selectedActionObject": "[10inch_no_Images.eez-project]:/actions/0",
     "subnavigationSelectedItems": {
@@ -237,10 +237,10 @@
                 {
                   "type": "tab",
                   "id": "#f941894a-8c9a-4758-8e7b-432bc679f4be",
-                  "name": "HomePage",
+                  "name": "AIForecast",
                   "component": "editor",
                   "config": {
-                    "objectPath": "[10inch_no_Images.eez-project]:/userPages/0",
+                    "objectPath": "[10inch_no_Images.eez-project]:/userPages/10",
                     "permanent": false
                   },
                   "icon": "svg:page"
@@ -1121,7 +1121,7 @@
           "x": -235.35881585323466,
           "y": -156.694565672441
         },
-        "scale": 0.67
+        "scale": 0.5
       },
       "timeline": {
         "isEditorActive": false,
@@ -1297,7 +1297,7 @@
           "x": -325.025479200445,
           "y": -106.88748412702748
         },
-        "scale": 0.67
+        "scale": 0.5
       },
       "timeline": {
         "isEditorActive": false,
@@ -1403,7 +1403,7 @@
           "x": -313.5999755859375,
           "y": -166.39999389648438
         },
-        "scale": 0.67
+        "scale": 0.5
       },
       "timeline": {
         "isEditorActive": false,
@@ -1450,6 +1450,23 @@
         },
         "scale": 1
       }
+    },
+    "[10inch_no_Images.eez-project]:/userPages/10[flow-state]": {
+      "selectionFront": {},
+      "selectionBack": {},
+      "transform": {
+        "translate": {
+          "x": -226.39235639981894,
+          "y": -87.12566673178742
+        },
+        "scale": 0.5
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
     }
   },
   "activeOutputSection": 0,
@@ -1472,7 +1489,7 @@
   ],
   "showInactiveFlowsInDebugger": true,
   "globalFlowZoom": true,
-  "flowZoom": 0.67,
+  "flowZoom": 0.5,
   "implementationLanguage": "C",
   "openDialogDefaultPath": "C:\\Users\\anton\\eez-projects\\eez-studio-project\\10inch_no_Images\\assets\\roadmap\\level_ongoing.png"
 }
