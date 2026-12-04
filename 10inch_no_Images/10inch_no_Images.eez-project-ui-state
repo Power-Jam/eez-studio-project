@@ -1,6 +1,6 @@
 {
   "navigation": {
-    "selectedUserPageObject": "[10inch_no_Images.eez-project]:/userPages/10",
+    "selectedUserPageObject": "[10inch_no_Images.eez-project]:/userPages/0",
     "selectedUserWidgetObject": "[10inch_no_Images.eez-project]:/userWidgets/1",
     "selectedActionObject": "[10inch_no_Images.eez-project]:/actions/0",
     "subnavigationSelectedItems": {
@@ -237,10 +237,10 @@
                 {
                   "type": "tab",
                   "id": "#f941894a-8c9a-4758-8e7b-432bc679f4be",
-                  "name": "AIForecast",
+                  "name": "HomePage",
                   "component": "editor",
                   "config": {
-                    "objectPath": "[10inch_no_Images.eez-project]:/userPages/10",
+                    "objectPath": "[10inch_no_Images.eez-project]:/userPages/0",
                     "permanent": false
                   },
                   "icon": "svg:page"
@@ -1144,7 +1144,7 @@
           "x": -354.1597125186417,
           "y": -199.98746634198233
         },
-        "scale": 1
+        "scale": 0.5
       },
       "timeline": {
         "isEditorActive": false,
@@ -1167,7 +1167,7 @@
           "x": -284.5606060606061,
           "y": -177.18787878787873
         },
-        "scale": 0.8
+        "scale": 0.5
       },
       "timeline": {
         "isEditorActive": false,
@@ -1189,7 +1189,7 @@
           "x": -262.50816161616166,
           "y": -117.27514240611683
         },
-        "scale": 0.8
+        "scale": 0.5
       },
       "timeline": {
         "isEditorActive": false,
@@ -1360,7 +1360,7 @@
           "x": -256.9512861688602,
           "y": -298.4862014946966
         },
-        "scale": 0.67
+        "scale": 0.5
       },
       "timeline": {
         "isEditorActive": false,
@@ -1386,7 +1386,7 @@
           "x": -213.2611932914631,
           "y": -152.56529716091256
         },
-        "scale": 0.67
+        "scale": 0.5
       },
       "timeline": {
         "isEditorActive": false,
